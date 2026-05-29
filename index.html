@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TODO 앱</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <h1 class="app__title">할 일</h1>
+      <p class="app__subtitle" id="summary">할 일이 없습니다.</p>
+    </header>
+
+    <form class="todo-form" id="todo-form" autocomplete="off">
+      <input
+        class="todo-form__input"
+        id="todo-input"
+        type="text"
+        placeholder="무엇을 해야 하나요?"
+        aria-label="새 할 일 입력"
+        maxlength="200"
+      />
+      <button class="todo-form__add" type="submit">추가</button>
+    </form>
+
+    <div class="filters" id="filters" role="tablist" aria-label="할 일 필터">
+      <button class="filters__btn is-active" data-filter="all" role="tab">전체</button>
+      <button class="filters__btn" data-filter="active" role="tab">진행 중</button>
+      <button class="filters__btn" data-filter="completed" role="tab">완료</button>
+    </div>
+
+    <ul class="todo-list" id="todo-list" aria-live="polite"></ul>
+
+    <p class="empty-state" id="empty-state" hidden>표시할 할 일이 없습니다.</p>
+
+    <footer class="app__footer">
+      <span id="active-count">0개 남음</span>
+      <button class="clear-btn" id="clear-completed" type="button">완료 항목 비우기</button>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

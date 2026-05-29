@@ -1,0 +1,8 @@
+# OMC 세션/상태 디렉터리
+.omc/
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
